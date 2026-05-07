@@ -77,3 +77,12 @@ A **Persistent Notepad** application showcasing my ability to bridge frontend UI
 ---
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ujjwal-tiwari3039&" alt="ujjwal-tiwari3039" /></p>
+## Star History
+
+<a href="https://www.star-history.com/?repos=ujjwal-tiwari3039%2Fujjwal-tiwari3039&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ujjwal-tiwari3039/ujjwal-tiwari3039&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ujjwal-tiwari3039/ujjwal-tiwari3039&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ujjwal-tiwari3039/ujjwal-tiwari3039&type=date&legend=top-left" />
+ </picture>
+</a>
