@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hyprwm/Hyprland/main/assets/header.svg" width="750">
+</p>
+
 # Hi, I'm Ujjwal Tiwari 👋
 
 🎓 B.Tech Cybersecurity Student
