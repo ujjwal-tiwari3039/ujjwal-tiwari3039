@@ -1,1 +1,42 @@
+# Hi, I'm Ujjwal Tiwari 👋
 
+🎓 B.Tech AI/ML Student
+💻 Interested in **Cybersecurity, AI/ML & Software Development**
+🚀 Building projects, learning new technologies and participating in hackathons.
+
+## 🛠️ Tech Stack
+
+* **Languages:** Python, C, C++, Java
+* **AI/ML:** Python, PyTorch, Machine Learning, Generative AI
+* **Backend:** FastAPI, Flask, Supabase
+* **Database:** PostgreSQL, Supabase, ChromaDB
+* **Tools:** Git, GitHub, Linux, VS Code
+
+## 🚀 What I'm Working On
+
+* 🤖 AI & Machine Learning projects
+* 🔐 Cybersecurity and security-focused projects
+* 🌐 Full-stack applications
+* 🧠 AI agents and LLM-based applications
+* 🏆 Hackathons and innovative projects
+
+## 📌 Featured Projects
+
+* **NutriLens** – AI-powered food nutrition analyzer
+* **KrishiVed** – AI-powered precision agriculture platform
+* **BIXU OS** – Smart and proactive AI companion
+* **AI Sign Language Assistant** – Indian Sign Language recognition system
+
+## 📊 GitHub Stats
+
+![Ujjwal's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight)
+
+## 🌱 Currently Learning
+
+`Cybersecurity` • `AI/ML` • `DSA` • `LLMs` • `Cloud & Backend Development`
+
+## 🤝 Let's Connect
+
+I'm always interested in building cool projects, collaborating on ideas, and learning something new.
+
+**Keep building. Keep learning. 🚀**
