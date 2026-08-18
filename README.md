@@ -29,9 +29,12 @@
 
 ## 📊 GitHub Stats
 
-![Ujjwal's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight)
+<div align="center">
 
-## 🌱 Currently Learning
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ujjwal-tiwari3039&theme=tokyo-night&hide_border=true)
+
+</div>## 🌱 Currently Learning
 
 `Cybersecurity` • `AI/ML` • `DSA` • `LLMs` • `Cloud & Backend Development`
 
