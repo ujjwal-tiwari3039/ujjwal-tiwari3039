@@ -1,6 +1,6 @@
 # Hi, I'm Ujjwal Tiwari 👋
 
-🎓 B.Tech AI/ML Student
+🎓 B.Tech Cybersecurity Student
 💻 Interested in **Cybersecurity, AI/ML & Software Development**
 🚀 Building projects, learning new technologies and participating in hackathons.
 
