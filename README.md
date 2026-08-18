@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=1000&color=1793D1&center=true&vCenter=true&width=500&lines=I+USE+ARCH+BTW+%F0%9F%90%A7;BTW+I+USE+ARCH;HYPRLAND+%3C3" />
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/hyprwm/Hyprland/main/assets/header.svg" width="750">
 </p>
 
@@ -47,3 +51,5 @@
 I'm always interested in building cool projects, collaborating on ideas, and learning something new.
 
 **Keep building. Keep learning. 🚀**
+
+
