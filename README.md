@@ -80,6 +80,14 @@ development**, I spend way too much time ricing my Hyprland setup, and I love ha
 | 🌾 **KrishiVed** | AI-powered precision agriculture platform |
 | 🧠 **BIXU OS** | A smart, proactive AI companion that remembers your context |
 
+<p align="center">
+  <a href="https://github.com/ujjwal-tiwari3039/qwen-pet">
+    <img src="https://raw.githubusercontent.com/ujjwal-tiwari3039/qwen-pet/main/assets/pets.png" width="100%" alt="Qwen Pet: Byte, Pixel, Momo, Frost and Nova, one desktop pet for each of my Hyprland themes" />
+  </a>
+  <br/>
+  <sub>🐾 <b>Qwen Pet</b>: one pet per desktop theme. It sees my screen, hears my voice and talks back, all running locally on my Arch + Hyprland rice.</sub>
+</p>
+
 ## `$ systemctl --user status ujjwal`
 
 ```ini
